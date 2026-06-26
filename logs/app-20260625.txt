@@ -1,0 +1,74 @@
+2026-06-25 05:57:39.195 +00:00 [INF] Received message. MessageId:"3a51d245-1972-4f9e-9f16-15742d9a172f", CorrelationId:0HNMIFKMRL9D2:00000005, SubmissionId:1
+2026-06-25 05:57:39.237 +00:00 [INF] Processing of Job 2 for message 3a51d245-1972-4f9e-9f16-15742d9a172f has started.
+2026-06-25 05:57:39.281 +00:00 [INF] Metadata of the File is: ID: 9, Name: Phase_2_API_Only_Training_Task_MySQL_2.0.pdf, Size: 373712 bytes, ContentType: application/pdf, Checksum: A947397709F00DD15A09ADB62A7DB739A60E875175265A065A2C273CFD821E36
+2026-06-25 05:57:39.282 +00:00 [INF] Processing of Job 2 for message 3a51d245-1972-4f9e-9f16-15742d9a172f has completed.
+2026-06-25 05:57:39.413 +00:00 [INF] Acknowledged Message "3a51d245-1972-4f9e-9f16-15742d9a172f"
+2026-06-25 06:29:01.614 +00:00 [INF] Received message. MessageId:"ca619438-95f6-45be-9d4a-8d5234ce45c3", CorrelationId:0HNMIGAVBJAE4:00000001, SubmissionId:1
+2026-06-25 06:29:01.692 +00:00 [INF] Processing of Job 3 for message ca619438-95f6-45be-9d4a-8d5234ce45c3 has started.
+2026-06-25 06:29:01.753 +00:00 [WRN] Metadata file not found for FileId: 10
+2026-06-25 06:29:01.755 +00:00 [ERR] Business processing logic failed for MessageId "ca619438-95f6-45be-9d4a-8d5234ce45c3"
+2026-06-25 06:29:01.811 +00:00 [ERR] Processing failed for the Job: 3
+2026-06-25 08:58:02.389 +00:00 [INF] Received message. MessageId:"9e1b844d-2dc4-4faa-8e97-d5f5e8a36435", CorrelationId:0HNMIIUEL85GR:00000003, SubmissionId:1
+2026-06-25 08:58:02.454 +00:00 [INF] Processing of Job 4 for message 9e1b844d-2dc4-4faa-8e97-d5f5e8a36435 has started.
+2026-06-25 08:58:02.526 +00:00 [ERR] Business processing logic failed for MessageId "9e1b844d-2dc4-4faa-8e97-d5f5e8a36435"
+2026-06-25 08:58:02.737 +00:00 [INF] Received message. MessageId:"9e1b844d-2dc4-4faa-8e97-d5f5e8a36435", CorrelationId:0HNMIIUEL85GR:00000003, SubmissionId:1
+2026-06-25 08:58:02.737 +00:00 [INF] Processing of Job 4 for message 9e1b844d-2dc4-4faa-8e97-d5f5e8a36435 has started.
+2026-06-25 08:58:02.742 +00:00 [ERR] Business processing logic failed for MessageId "9e1b844d-2dc4-4faa-8e97-d5f5e8a36435"
+2026-06-25 08:58:02.919 +00:00 [INF] Received message. MessageId:"9e1b844d-2dc4-4faa-8e97-d5f5e8a36435", CorrelationId:0HNMIIUEL85GR:00000003, SubmissionId:1
+2026-06-25 08:58:02.920 +00:00 [INF] Processing of Job 4 for message 9e1b844d-2dc4-4faa-8e97-d5f5e8a36435 has started.
+2026-06-25 08:58:02.924 +00:00 [ERR] Business processing logic failed for MessageId "9e1b844d-2dc4-4faa-8e97-d5f5e8a36435"
+2026-06-25 08:58:02.975 +00:00 [INF] Received message. MessageId:"9e1b844d-2dc4-4faa-8e97-d5f5e8a36435", CorrelationId:0HNMIIUEL85GR:00000003, SubmissionId:1
+2026-06-25 08:58:02.976 +00:00 [INF] Processing of Job 4 for message 9e1b844d-2dc4-4faa-8e97-d5f5e8a36435 has started.
+2026-06-25 08:58:02.981 +00:00 [ERR] Business processing logic failed for MessageId "9e1b844d-2dc4-4faa-8e97-d5f5e8a36435"
+2026-06-25 08:58:02.982 +00:00 [ERR] Processing failed for the Job: 4
+2026-06-25 09:27:41.668 +00:00 [INF] Received message. MessageId:"19538734-f748-459c-8ccb-f08413ed2c6f", CorrelationId:0HNMIIUEL85GS:00000001, SubmissionId:1
+2026-06-25 09:27:41.799 +00:00 [INF] Processing of Job 5 for message 19538734-f748-459c-8ccb-f08413ed2c6f has started.
+2026-06-25 09:27:42.020 +00:00 [ERR] Business processing logic failed for MessageId "19538734-f748-459c-8ccb-f08413ed2c6f"
+2026-06-25 09:27:42.513 +00:00 [INF] Retrying the Job: 5, Current Attempt:1
+2026-06-25 09:27:42.694 +00:00 [INF] Received message. MessageId:"19538734-f748-459c-8ccb-f08413ed2c6f", CorrelationId:0HNMIIUEL85GS:00000001, SubmissionId:1
+2026-06-25 09:27:42.697 +00:00 [INF] Processing of Job 5 for message 19538734-f748-459c-8ccb-f08413ed2c6f has started.
+2026-06-25 09:27:42.713 +00:00 [ERR] Business processing logic failed for MessageId "19538734-f748-459c-8ccb-f08413ed2c6f"
+2026-06-25 09:27:42.750 +00:00 [INF] Retrying the Job: 5, Current Attempt:2
+2026-06-25 09:27:43.209 +00:00 [INF] Received message. MessageId:"19538734-f748-459c-8ccb-f08413ed2c6f", CorrelationId:0HNMIIUEL85GS:00000001, SubmissionId:1
+2026-06-25 09:27:43.211 +00:00 [INF] Processing of Job 5 for message 19538734-f748-459c-8ccb-f08413ed2c6f has started.
+2026-06-25 09:27:43.225 +00:00 [ERR] Business processing logic failed for MessageId "19538734-f748-459c-8ccb-f08413ed2c6f"
+2026-06-25 09:27:43.260 +00:00 [INF] Retrying the Job: 5, Current Attempt:3
+2026-06-25 09:27:43.295 +00:00 [INF] Received message. MessageId:"19538734-f748-459c-8ccb-f08413ed2c6f", CorrelationId:0HNMIIUEL85GS:00000001, SubmissionId:1
+2026-06-25 09:27:43.297 +00:00 [INF] Processing of Job 5 for message 19538734-f748-459c-8ccb-f08413ed2c6f has started.
+2026-06-25 09:27:43.307 +00:00 [ERR] Business processing logic failed for MessageId "19538734-f748-459c-8ccb-f08413ed2c6f"
+2026-06-25 09:27:43.310 +00:00 [ERR] Processing failed for the Job: 5
+2026-06-25 09:30:57.863 +00:00 [INF] Received message. MessageId:"331f932b-5b8b-433e-8066-a8aee1633a71", CorrelationId:0HNMIIUEL85GT:00000001, SubmissionId:1
+2026-06-25 09:30:57.931 +00:00 [INF] Processing of Job 6 for message 331f932b-5b8b-433e-8066-a8aee1633a71 has started.
+2026-06-25 09:30:58.024 +00:00 [INF] Metadata of the File is: ID: 13, Name: Phase_2_API_Only_Training_Task_MySQL_2.0.pdf, Size: 373712 bytes, ContentType: application/pdf, Checksum: A947397709F00DD15A09ADB62A7DB739A60E875175265A065A2C273CFD821E36
+2026-06-25 09:30:58.027 +00:00 [INF] Processing of Job 6 for message 331f932b-5b8b-433e-8066-a8aee1633a71 has completed.
+2026-06-25 09:30:58.190 +00:00 [INF] Acknowledged Message "331f932b-5b8b-433e-8066-a8aee1633a71"
+2026-06-25 13:32:52.430 +00:00 [INF] Received message. MessageId:"6654d079-1174-4e83-8993-e9c2133ac4a0", CorrelationId:0HNMINNR6TV10:00000002, SubmissionId:1
+2026-06-25 13:32:52.476 +00:00 [INF] Processing of Job 7 for message 6654d079-1174-4e83-8993-e9c2133ac4a0 has started.
+2026-06-25 13:32:52.529 +00:00 [INF] Metadata of the File is: ID: 14, Name: Phase_2_API_Only_Training_Task_MySQL_2.0.pdf, Size: 373712 bytes, ContentType: application/pdf, Checksum: A947397709F00DD15A09ADB62A7DB739A60E875175265A065A2C273CFD821E36
+2026-06-25 13:32:52.530 +00:00 [INF] Fetching trainee profile from directory for TraineeId: 123
+2026-06-25 13:32:52.718 +00:00 [INF] Execution attempt. Source: 'ITrainingDirectoryClient-standard//Standard-Retry', Operation Key: 'null', Result: '200', Handled: 'false', Attempt: '0', Execution Time: 60.3544ms
+2026-06-25 13:32:52.738 +00:00 [INF] Successfully retrieved profile for Kshitij Poojary (Python)
+2026-06-25 13:32:52.739 +00:00 [INF] Processing of Job 7 for message 6654d079-1174-4e83-8993-e9c2133ac4a0 has completed.
+2026-06-25 13:32:52.835 +00:00 [INF] Acknowledged Message "6654d079-1174-4e83-8993-e9c2133ac4a0"
+2026-06-25 13:59:00.935 +00:00 [INF] Received message. MessageId:"0da8213f-024e-432b-94f4-7bb2668e41f8", CorrelationId:0HNMINNR6TV11:00000001, SubmissionId:1
+2026-06-25 13:59:01.015 +00:00 [INF] Processing of Job 8 for message 0da8213f-024e-432b-94f4-7bb2668e41f8 has started.
+2026-06-25 13:59:01.113 +00:00 [INF] Metadata of the File is: ID: 15, Name: DSU.txt, Size: 1263 bytes, ContentType: text/plain, Checksum: A464AB6A9D2E28273BFCED5AA719F170C612AFF8F5CD557D7E41698A11D5F30D
+2026-06-25 13:59:01.115 +00:00 [INF] Fetching trainee profile from directory for TraineeId: 123
+2026-06-25 13:59:01.431 +00:00 [INF] Execution attempt. Source: 'ITrainingDirectoryClient-standard//Standard-Retry', Operation Key: 'null', Result: '200', Handled: 'false', Attempt: '0', Execution Time: 97.9719ms
+2026-06-25 13:59:01.470 +00:00 [INF] Successfully retrieved profile for Kshitij Poojary. Details - Email: kshitij.poojary@zeus.com, TechStack: Python, Status: Active
+2026-06-25 13:59:01.473 +00:00 [INF] Processing of Job 8 for message 0da8213f-024e-432b-94f4-7bb2668e41f8 has completed.
+2026-06-25 13:59:01.674 +00:00 [INF] Acknowledged Message "0da8213f-024e-432b-94f4-7bb2668e41f8"
+2026-06-25 14:03:47.761 +00:00 [INF] Received message. MessageId:"0fe84cec-cbcc-4a24-95d2-e005f52506c0", CorrelationId:0HNMIO9UMIQ7Q:00000001, SubmissionId:1
+2026-06-25 14:03:47.820 +00:00 [INF] Processing of Job 9 for message 0fe84cec-cbcc-4a24-95d2-e005f52506c0 has started.
+2026-06-25 14:03:47.909 +00:00 [INF] Metadata of the File is: ID: 16, Name: DSU.txt, Size: 1263 bytes, ContentType: text/plain, Checksum: A464AB6A9D2E28273BFCED5AA719F170C612AFF8F5CD557D7E41698A11D5F30D
+2026-06-25 14:03:47.910 +00:00 [INF] Fetching trainee profile from directory for TraineeId: 123
+2026-06-25 14:03:48.214 +00:00 [WRN] Execution attempt. Source: 'ITrainingDirectoryClient-standard//Standard-Retry', Operation Key: 'null', Result: 'Connection refused (localhost:5118)', Handled: 'true', Attempt: '0', Execution Time: 110.9205ms
+2026-06-25 14:03:48.233 +00:00 [WRN] Resilience event occurred. EventName: 'OnRetry', Source: 'ITrainingDirectoryClient-standard//Standard-Retry', Operation Key: 'null', Result: 'Connection refused (localhost:5118)'
+2026-06-25 14:03:49.319 +00:00 [ERR] Resilience event occurred. EventName: 'OnCircuitOpened', Source: 'ITrainingDirectoryClient-standard//Standard-CircuitBreaker', Operation Key: 'null', Result: 'Connection refused (localhost:5118)'
+2026-06-25 14:03:49.322 +00:00 [WRN] Execution attempt. Source: 'ITrainingDirectoryClient-standard//Standard-Retry', Operation Key: 'null', Result: 'Connection refused (localhost:5118)', Handled: 'true', Attempt: '1', Execution Time: 9.7067ms
+2026-06-25 14:03:49.324 +00:00 [WRN] Resilience event occurred. EventName: 'OnRetry', Source: 'ITrainingDirectoryClient-standard//Standard-Retry', Operation Key: 'null', Result: 'Connection refused (localhost:5118)'
+2026-06-25 14:03:50.323 +00:00 [INF] Execution attempt. Source: 'ITrainingDirectoryClient-standard//Standard-Retry', Operation Key: 'null', Result: 'The circuit is now open and is not allowing calls.', Handled: 'false', Attempt: '2', Execution Time: 1.879ms
+2026-06-25 14:03:50.335 +00:00 [WRN] Training Directory service is unavailable after resilience retries. Executing fallback policy.
+2026-06-25 14:03:50.350 +00:00 [INF] Successfully retrieved profile for Fallback Profile (Service Offline). Details - Email: offline@system.com, TechStack: Unknown, Status: Unavailable
+2026-06-25 14:03:50.350 +00:00 [INF] Processing of Job 9 for message 0fe84cec-cbcc-4a24-95d2-e005f52506c0 has completed.
+2026-06-25 14:03:50.441 +00:00 [INF] Acknowledged Message "0fe84cec-cbcc-4a24-95d2-e005f52506c0"

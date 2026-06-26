@@ -1,0 +1,6 @@
+2026-06-24 13:54:26.545 +00:00 [ERR] Error while processing RabbitMQ message
+2026-06-24 13:57:31.858 +00:00 [INF] Received message. MessageId:"af5cb097-3714-4a09-8347-97d9717cbb09", CorrelationId:0HNMHV0CCV3S4:00000001, SubmissionId:1
+2026-06-24 13:57:31.906 +00:00 [INF] Processing of Job 1 for message af5cb097-3714-4a09-8347-97d9717cbb09 has started.
+2026-06-24 13:57:31.961 +00:00 [INF] Metadata of the File is: ID: 8, Name: Phase_2_API_Only_Training_Task_MySQL_2.0.pdf, Size: 373712 bytes, ContentType: application/pdf, Checksum: A947397709F00DD15A09ADB62A7DB739A60E875175265A065A2C273CFD821E36
+2026-06-24 13:57:31.963 +00:00 [INF] Processing of Job 1 for message af5cb097-3714-4a09-8347-97d9717cbb09 has completed.
+2026-06-24 13:57:32.077 +00:00 [INF] Acknowledged Message "af5cb097-3714-4a09-8347-97d9717cbb09"
